@@ -1,0 +1,1 @@
+Fetches an HTTP URL for an env template preview, scrapes HTML meta tags while deduping adjacent duplicates, and prints a tiny ASCII chart.
