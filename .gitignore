@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.mypy_cache/
+*.orig
+*.swo
+.cache/
+*.bak
+*.tmp
+__pycache__/
